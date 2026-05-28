@@ -47,4 +47,8 @@ A beginner cybersecurity-focused Python project that helps users:
 1. Clone the repository
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/Lakshmi3126/Password-Security-Tool.git
+
+git add .
+git commit -m "Added advanced GUI and usability improvements"
+git push
