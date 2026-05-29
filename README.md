@@ -48,7 +48,19 @@ A beginner cybersecurity-focused Python project that helps users:
 
 ```bash
 git clone https://github.com/Lakshmi3126/Password-Security-Tool.git
+```
 
-git add .
-git commit -m "Added advanced GUI and usability improvements"
-git push
+2. Run the program
+
+```bash
+python password_checker.py
+```
+
+---
+
+## Future Improvements
+
+- GUI version using Tkinter
+- Save password history
+- Clipboard copy feature
+- Password manager support
